@@ -1,0 +1,13 @@
+privateNodes:
+  enabled: true
+  vpn:
+    enabled: true
+    nodeToNode:
+      enabled: true
+controlPlane:
+  service:
+    spec:
+      type: LoadBalancer
+networking:
+  podCIDR: 10.65.0.0/16
+  serviceCIDR: 10.129.0.0/16

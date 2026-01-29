@@ -1,0 +1,22 @@
+prometheus:
+  prometheusSpec:
+    enableRemoteWriteReceiver: true
+    routePrefix: /prometheus
+    extraArgs:
+      web.enable-lifecycle: null
+      web.enable-remote-write-receiver: null
+    enableFeatures:
+      - metadata-wal-records
+  service:
+    type: LoadBalancer
+    annotations:
+      service.beta.kubernetes.io/aws-load-balancer-type: "nlb"
+      service.beta.kubernetes.io/aws-load-balancer-internal: "true"
+    port: 9090
+    targetPort: 9090
+    protocol: TCP
+
+grafana:
+  enabled: true
+  adminPassword: "admin"
+  defaultDashboardsEnabled: false

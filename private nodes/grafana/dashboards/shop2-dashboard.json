@@ -1,0 +1,23 @@
+{
+  "title": "vCluster Metrics - Shop2",
+  "panels": [
+    {
+      "type": "graph",
+      "title": "CPU Usage per vCluster",
+      "targets": [
+        {
+          "expr": "sum by(vcluster_name)(rate(k8s_pod_cpu_time_seconds_total{namespace=~'.*-shop2'}[5m]))"
+        }
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Memory per vCluster",
+      "targets": [
+        {
+          "expr": "sum by(vcluster_name)(k8s_pod_memory_working_set_bytes{namespace=~'.*-shop2'})"
+        }
+      ]
+    }
+  ]
+}

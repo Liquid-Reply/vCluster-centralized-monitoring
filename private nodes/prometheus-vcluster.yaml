@@ -1,0 +1,5 @@
+server:
+  enabled: true
+  remoteWrite:
+    - url: <nlb_url_with_http>:9090/prometheus/api/v1/write
+      protobuf_message: io.prometheus.write.v2.Request
