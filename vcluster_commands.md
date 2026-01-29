@@ -1,6 +1,6 @@
 # Command Guide
 
-Follow the commands in this guide in order to recreate the private node setup from the blogpost. 
+Follow the commands in this guide in order to recreate the "regular vCluster" setup from the blogpost. 
 All commands assume you are in the `/vcluster` directory.
 
 ### Starting minikube and creating namespaces
